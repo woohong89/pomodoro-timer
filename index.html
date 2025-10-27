@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Pomodoro Timer</h1>
+        <p id="session-label">Work Session</p>
+        <div id="timer">25:00</div>
+
+        <div class="buttons">
+            <button id="start">Start</button>
+            <button id="pause">Pause</button>
+            <button id="reset">Reset</button>
+        </div>
+
+        <p id="session-count">Completed Sessions: 0</p>
+    </div>
+
+    <audio id="bell" src="https://assets.mixkit.co/active_storage/sfx/2563/2563-preview.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
